@@ -1,0 +1,7 @@
+crppe,pathologie,type_recrutement,retro_profondeur,prospectif_debut,file_active,quest_envoyes,quest_recus,cs_indiquees,cs_realisees,demarches_conseillees,demarches_abouties,professions_pere,professions_mere,etp_mobilises,commentaires
+Amiens (CHU Amiens-Picardie),Hypospadias,Rétrospectif,10 ans,En cours,910,910,157,69,29,14,1,"Agriculteur, espaces verts, bois",À renseigner,0.50,"Données pilote Amiens (mai 2026)"
+Amiens (CHU Amiens-Picardie),Tumeur cérébrale,Rétrospectif,10 ans,En cours,210,210,37,14,4,2,0,À renseigner,À renseigner,0.00,"ETP mutualisé sur ligne Hypospadias"
+Amiens (CHU Amiens-Picardie),Leucémie,Rétrospectif,10 ans,En cours,204,204,34,15,9,6,1,"Agriculteur (LAL B reconnue)",À renseigner,0.00,"1 reconnaissance FIVP confirmée"
+Amiens (CHU Amiens-Picardie),TND,Rétrospectif,2 ans,En cours,416,416,35,2,2,2,0,À renseigner,À renseigner,0.00,""
+Lyon (HCL),Hypospadias,Prospectif,,2026-11,100,0,0,0,0,0,0,,,0.10,"Créneaux 30-45 min santé env."
+Grenoble (CHU Grenoble Alpes),Hypospadias,Prospectif,,2026-12,0,0,0,0,0,0,0,,,0.20,"Dr Bousselmi 20 % PH"
