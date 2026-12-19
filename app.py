@@ -10,7 +10,7 @@ st.set_page_config(
     layout="wide",
 )
 
-DATA_DIR = "data"
+DATA_DIR = "."
 
 @st.cache_data
 def load_csv(name: str) -> pd.DataFrame:
